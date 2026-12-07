@@ -1,54 +1,47 @@
-# Bhargav Gohel — Portfolio
+# Bhargav Gohel | Portfolio
 
-A dark, gradient-accented personal portfolio site built with React, Vite, and Tailwind CSS.
+My personal portfolio site, built with React, Vite and Tailwind CSS.
 
-🔗 Live: [github.com/bgvdev/portfolio](https://github.com/bgvdev/portfolio)
+Live: [bgvdev.github.io](https://bgvdev.github.io)
 
 ## Sections
 
-- **Hero** — intro, role, and quick CTAs
-- **About** — bio and education
-- **Experience** — work history timeline (JBK Technologies, Cybercom Creation)
-- **Skills** — languages, frameworks, databases, and tools
-- **Projects** — AuctionAlgo, Bidsquare, 1stopbedrooms
-- **Achievements** — highlights and contributions
-- **Contact** — email, phone, and social links
+- **Hero:** intro and links to projects and contact
+- **Skills:** languages, frameworks and AI tools
+- **Experience:** JBK Technologies and Cybercom Creation
+- **Projects:** AI Interview Suite, DocChat and TrakSpend
+- **Contact:** email, LinkedIn and GitHub
 
-## Tech Stack
-
-- [React 18](https://react.dev/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-
-## Getting Started
+## Run locally
 
 ```bash
 npm install
-npm run dev
+npm run dev       # http://localhost:5173
 ```
 
-The dev server runs at `http://localhost:5173`.
-
-### Build for production
+Build for production:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Project Structure
+## Project structure
 
 ```
 src/
-  components/   # UI sections (Hero, About, Experience, Skills, Projects, Contact, ...)
-  data/         # Site content (profile, experience, skills, projects)
-  hooks/        # Scroll-reveal animation hook
-  App.jsx       # Page composition
-  main.jsx      # Entry point
+  components/   One file per section, with its content inside
+  App.jsx       Page layout
+  main.jsx      Entry point
+public/         Favicons and profile photo
 ```
 
-To update the content shown on the site, edit [src/data/content.js](src/data/content.js).
+To change the content, edit the matching component, for example `src/components/Projects.jsx`.
+
+## Deployment
+
+Every push to `main` builds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`.
 
 ## License
 
-Personal project — all rights reserved.
+Personal project, all rights reserved.
