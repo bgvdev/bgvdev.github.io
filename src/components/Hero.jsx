@@ -32,9 +32,9 @@ export default function Hero() {
             </h1>
           </div>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
-            Over three years building APIs, multi-tenant backends and the Next.js frontends on top — across auction,
-            e-commerce and real estate products. Recently that has meant building LLM features into production
-            backends: structured outputs, prompt design and the plumbing that makes them reliable.
+            Over three years building APIs, multi-tenant backends and the Next.js frontends on top, across auction,
+            e-commerce and real estate products. Recently that has meant building AI into production backends: RAG
+            pipelines, LangGraph agents and structured LLM outputs.
           </p>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mt-8 w-full sm:w-auto">
             <a

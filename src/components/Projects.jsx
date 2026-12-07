@@ -2,8 +2,8 @@ const projects = [
   {
     title: 'AI Interview Suite',
     description:
-      'A mock-interview platform that reads your resume PDF and a job description, asks questions built for that role, then uses OpenRouter LLMs to grade each answer and return an overall score, feedback and a hiring recommendation.',
-    tags: ['FastAPI', 'Python', 'Next.js', 'PostgreSQL', 'LLM Integration', 'OpenRouter'],
+      'An AI mock-interview platform on LangGraph: a multi-step workflow plans tailored questions from your resume and the job description, and a coach agent tracks your progress, spots missing skills and guides you to improve.',
+    tags: ['FastAPI', 'Python', 'Next.js', 'PostgreSQL', 'Redis', 'LangGraph', 'LangChain', 'OpenRouter'],
     live: 'https://aiinterviewsuite.vercel.app',
     repos: [{ label: 'Code', href: 'https://github.com/ai-interview-suite' }],
   },

@@ -32,38 +32,42 @@ const roles = [
   {
     company: 'JBK Technologies',
     title: 'Full Stack Developer',
-    period: 'Aug 2024 — Sep 2026',
+    period: 'Aug 2024 - Sep 2026',
     location: 'Remote · Pune, India',
     current: false,
-    summary: 'Full-stack work on real estate and auction products, leaning backend.',
+    summary: 'Full-stack work on real estate and auction products, leaning backend and AI.',
     highlights: [
       {
         label: 'RealtyFlow',
-        text: 'Built the multi-tenant FastAPI backend — tenant isolation, role-based access and JWT/OAuth2 auth on PostgreSQL.',
+        text: 'Built the multi-tenant FastAPI backend with tenant isolation, role-based access and JWT/OAuth2 auth on PostgreSQL.',
       },
       {
         label: 'AuctionAlgo',
-        text: 'Shipped features end to end on auctionalgo.com — FastAPI REST APIs and a server-rendered Next.js frontend.',
+        text: 'Shipped features end to end on auctionalgo.com, from FastAPI REST APIs to a server-rendered Next.js frontend.',
       },
       {
         label: 'Bidsquare',
         text: 'Maintained core auction features on bidsquare.com, with production fixes and performance work.',
       },
       {
-        label: 'LLM Integration',
-        text: 'Added LLM features through the OpenAI SDK, with prompts returning Pydantic-validated structured output.',
+        label: 'AI & RAG',
+        text: 'Built RAG pipelines and agentic workflows with LangChain and LangGraph, with Pydantic-validated LLM output.',
+      },
+      {
+        label: 'Feature Ownership',
+        text: 'Owned features from requirements to release: design, build, deploy and production support.',
       },
       {
         label: 'Infra & Quality',
         text: 'Redis and Kafka for event-driven background jobs, Pytest coverage, and Docker plus GitHub Actions for CI/CD.',
       },
     ],
-    stack: ['FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Next.js', 'TypeScript', 'Redis', 'Kafka', 'Docker'],
+    stack: ['FastAPI', 'SQLAlchemy', 'PostgreSQL', 'Next.js', 'TypeScript', 'LangChain', 'LangGraph', 'Redis', 'Kafka', 'Docker'],
   },
   {
     company: 'Cybercom Creation',
     title: 'Software Developer',
-    period: 'Feb 2023 — Aug 2024',
+    period: 'Feb 2023 - Aug 2024',
     location: 'Ahmedabad, India',
     current: false,
     summary: 'Features and performance work on 1stopbedrooms.com, a large US e-commerce platform.',
