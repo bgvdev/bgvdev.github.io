@@ -8,6 +8,14 @@ const projects = [
     repos: [{ label: 'Code', href: 'https://github.com/ai-interview-suite' }],
   },
   {
+    title: 'DocChat',
+    description:
+      'A RAG app for chatting with your PDF and text files, where every answer cites the passages it came from. Answers stream live from either a fixed retrieval pipeline or a tool-calling agent built without LangChain, which remembers the conversation and asks before deleting anything.',
+    tags: ['FastAPI', 'Python', 'React', 'PostgreSQL', 'pgvector', 'RAG', 'OpenRouter'],
+    live: 'https://aidocchat.vercel.app',
+    repos: [{ label: 'Code', href: 'https://github.com/bgvdev/docchat' }],
+  },
+  {
     title: 'TrakSpend',
     description:
       'A personal finance app for logging and filtering spending, exporting records, and seeing where the money goes through a dashboard and visual reports, backed by a containerized Laravel API.',
