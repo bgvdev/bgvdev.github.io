@@ -5,7 +5,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Themeable Material 3 tokens — actual values live as CSS variables
+        // Themeable Material 3 tokens, actual values live as CSS variables
         // (:root = light, .dark = dark) in src/index.css. rgb(var / <alpha-value>)
         // keeps opacity modifiers like bg-surface/80 and primary/10 working.
         'surface-dim': 'rgb(var(--surface-dim) / <alpha-value>)',

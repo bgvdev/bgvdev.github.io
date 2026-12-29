@@ -29,7 +29,7 @@ export default function Nav() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
       <div className="h-20 box-content max-w-container-max mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <span className="font-headline-md text-[24px] sm:text-headline-md text-on-surface tracking-tight">
+          <span className="font-headline-md text-[24px] sm:text-headline-md md:text-[24px] lg:text-headline-md text-on-surface tracking-tight whitespace-nowrap">
             <a
               className="inline-flex items-center min-h-11 transition-colors uppercase text-primary font-bold"
               data-path="hero"
@@ -53,12 +53,12 @@ export default function Nav() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          {/* Primary CTA — desktop only; the mobile menu carries its own copy */}
+          {/* Primary CTA, desktop only; the mobile menu carries its own copy */}
           <a
-            className="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded border border-primary text-primary font-code-sm text-code-sm transition-colors hover:bg-primary hover:text-on-primary"
+            className="hidden md:inline-flex whitespace-nowrap items-center justify-center px-5 py-2.5 rounded border border-primary text-primary font-code-sm text-code-sm transition-colors hover:bg-primary hover:text-on-primary"
             href="#contact"
           >
-            Start a Project
+            Get in Touch
           </a>
           <button
             type="button"
@@ -73,7 +73,7 @@ export default function Nav() {
         </div>
       </div>
 
-      {/* Mobile menu — the only navigation below md */}
+      {/* Mobile menu, the only navigation below md */}
       <nav
         id="mobile-menu"
         hidden={!open}
@@ -96,7 +96,7 @@ export default function Nav() {
           href="#contact"
           onClick={() => setOpen(false)}
         >
-          Start a Project
+          Get in Touch
         </a>
       </nav>
     </header>
